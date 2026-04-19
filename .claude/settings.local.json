@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:api.anthropic.com)",
+      "Bash(gunzip -c \"/Users/andy/.claude/projects/-Users-andy-claude-lab-unicorn-presentation/fc67cc25-9125-42b2-8efe-a2fca9454dee/tool-results/webfetch-1776563360273-qyq72h.bin\")",
+      "Bash(tar -xO \"i-want-to-build-a-presentation-slide-deck-about-unicorn-bein/project/Unicorns.html\")"
+    ]
+  }
+}
